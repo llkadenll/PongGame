@@ -1,8 +1,8 @@
 export const CONFIG_DATA = {
   size: 700,
   primaryColor: '#9000ff',
-  paddleWidth: 0.2,
-  playerSpeed: 5,
+  paddleWidth: 0.15,
+  playerSpeed: 8,
   playerLeftControls: {
     up: 'w',
     down: 's'
@@ -11,6 +11,6 @@ export const CONFIG_DATA = {
     up: 'ArrowUp',
     down: 'ArrowDown'
   },
-  ballSpeed: 4,
+  ballSpeed: 8,
   ballSpeedIncreaseAfterPaddleHit: 0.1
 };

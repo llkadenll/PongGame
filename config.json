@@ -2,7 +2,7 @@
   "size": 700,
   "primaryColor": "#9000ff",
   "paddleWidth": 0.15,
-  "playerSpeed": 3,
+  "playerSpeed": 8,
   "playerLeftControls": {
     "up": "w",
     "down": "s"
@@ -11,6 +11,6 @@
     "up": "ArrowUp",
     "down": "ArrowDown"
   },
-  "ballSpeed": 3.5,
+  "ballSpeed": 8,
   "ballSpeedIncreaseAfterPaddleHit": 0.1
 }
